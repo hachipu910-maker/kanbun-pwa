@@ -66,7 +66,7 @@ body.quiz-active main{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
 .next-dock .btn:disabled{opacity:.42;cursor:default}
 .skiptext{color:var(--muted);font-weight:bold}
 @media(max-width:360px){.next-dock .btn:not(.previous-btn){font-size:13px}.next-dock .previous-btn{font-size:12px}}
-</style></head><body><main><header><div><div class="eyebrow">大学入試・漢文トレーニング</div><h1>漢文攻略</h1><div class="muted">頻出度順に、句形と副詞を定着させる。</div></div><div class="seal" aria-hidden="true">漢</div></header><div id="update" role="status"></div><div id="overview"></div><nav aria-label="学習モード"><button data-tab="cards">暗記</button><button data-tab="quiz">テスト</button><button data-tab="list">一覧</button><button data-tab="stats">記録・設定</button></nav><section id="main"></section><footer><span id="connection"></span>　v1.4.0　｜　頻出度は推定学習優先度</footer><section id="practice-settings-bottom" aria-label="出題設定" hidden></section></main>
+</style></head><body><main><header><div><div class="eyebrow">大学入試・漢文トレーニング</div><h1>漢文攻略</h1><div class="muted">句形・重要語・助字を体系的に定着させる。</div></div><div class="seal" aria-hidden="true">漢</div></header><div id="update" role="status"></div><div id="overview"></div><nav aria-label="学習モード"><button data-tab="cards">暗記</button><button data-tab="quiz">テスト</button><button data-tab="list">一覧</button><button data-tab="stats">記録・設定</button></nav><section id="main"></section><footer><span id="connection"></span>　v2.0.0　｜　頻出度は推定学習優先度</footer><section id="practice-settings-bottom" aria-label="出題設定" hidden></section></main>
 <script id="content" type="text/plain">
 S|句形|反語|豈〜哉|あに〜んや|どうして〜だろうか、いや〜ない|豈可忘恩哉。＝どうして恩を忘れられようか。|あに恩を忘るべけんや。
 S|句形|反語|安〜乎|いづくんぞ〜んや|どうして〜だろうか、いや〜ない|安能知之乎。＝どうしてそれを知り得ようか。|いづくんぞ能くこれを知らんや。
@@ -204,6 +204,270 @@ B|副詞|時間|頃|しばらくして|少したって・ほどなく|頃有人�
 B|副詞|推量|或|あるいは|ひょっとすると／ある者は|或有之。＝ひょっとするとそういうことがある。|あるいはこれ有らん。
 B|副詞|時間|漸|やうやく|しだいに|漸知其理。＝しだいに道理を知る。|やうやく其の理を知る。
 B|副詞|程度|極|きはめて|非常に・きわめて|極寒。＝きわめて寒い。|きはめて寒し。
+S|句形|否定|未必〜|いまだ必ずしも〜ず|必ずしも〜とは限らない|未必善。＝必ずしも良いとは限らない。|いまだ必ずしも善ならず。
+S|句形|不可能|不能〜|〜することあたはず|〜できない|不能行。＝実行できない。|行ふことあたはず。
+S|句形|不可能|無以〜|もって〜する無し|〜する手段がない|無以答之。＝それに答える手段がない。|もってこれに答ふる無し。
+A|句形|不可能|不足以〜|もって〜するに足らず|〜するには不十分だ|不足以信。＝信じるには不十分だ。|もって信ずるに足らず。
+S|句形|二重否定|莫不〜|〜せざるはなし|誰もが〜する|莫不笑。＝誰もが笑う。|笑はざるはなし。
+A|句形|二重否定|未有不〜|いまだ〜せざる有らず|これまで〜しないものはない|未有不死者。＝死なない者はこれまでいない。|いまだ死せざる者有らず。
+A|句形|疑問|幾何|いくばく|どれほど・いくつ|其数幾何。＝その数はいくつか。|其の数いくばくぞ。
+S|句形|疑問|何故〜|なんのゆゑぞ〜|なぜ〜か|何故不帰。＝なぜ帰らないのか。|何の故ぞ帰らざる。
+A|句形|疑問・反語|何以 A 為|なんぞAをもってせん|どうしてAが必要なのか|何以富為。＝どうして富が必要なのか。|なんぞ富をもってせん。
+S|句形|反語|独〜乎|ひとり〜んや|どうして〜だけだろうか|独我不知乎。＝私だけが知らないことがあろうか。|ひとり我知らざらんや。
+A|句形|疑問・反語|胡〜|なんぞ〜|なぜ〜か|胡不帰。＝なぜ帰らないのか。|なんぞ帰らざる。
+A|句形|疑問・反語|奚〜|なんぞ〜|なぜ〜か|奚不問。＝なぜ尋ねないのか。|なんぞ問はざる。
+A|句形|使役|教 A B|AをしてBせしむ|AにBさせる|教子読書。＝子に本を読ませる。|子をして書を読ましむ。
+A|句形|使役|命 A B|Aに命じてBせしむ|AにBするよう命じる|命人守門。＝人に門を守らせる。|人に命じて門を守らしむ。
+S|句形|比較|A 不若 B|AはBにしかず|AはBに及ばない|聞不若見。＝聞くことは見ることに及ばない。|聞くは見るにしかず。
+S|句形|比況|如〜|〜がごとし|〜のようだ|光如月。＝光は月のようだ。|光月のごとし。
+A|句形|比況|若〜（比況）|〜がごとし|〜のようだ|其声若雷。＝その声は雷のようだ。|其の声雷のごとし。
+S|句形|比較|A 孰与 B|AはBといづれぞ|AとBのどちらが〜か|我孰与彼賢。＝私と彼とではどちらが賢いか。|我は彼といづれか賢なる。
+A|句形|累加|非独 A 亦 B|ひとりAのみならずまたB|AだけでなくBも|非独知之、亦好之。＝知るだけでなく好みもする。|ひとりこれを知るのみならず、またこれを好む。
+A|句形|累加|不但 A 亦 B|ただAのみならずまたB|AだけでなくBも|不但聴之、亦記之。＝聞くだけでなく記録もする。|ただこれを聴くのみならず、またこれを記す。
+A|句形|限定|只〜|ただ〜のみ|ただ〜だけ|只求安。＝安らぎだけを求める。|ただ安きを求むるのみ。
+A|句形|限定|特〜|ただ〜のみ|ただ〜だけ|特恐失之。＝ただそれを失うことが心配だ。|ただこれを失ふを恐るるのみ。
+A|句形|仮定|如〜（仮定）|もし〜ば|もし〜ならば|如有疑、問之。＝もし疑問があれば尋ねよ。|もし疑ひ有らば、これを問へ。
+A|句形|仮定|使〜（仮定）|もし〜ば|仮に〜ならば|使我得志、必救民。＝仮に私が志を遂げたなら必ず民を救う。|もし我志を得ば、必ず民を救はん。
+A|句形|仮定|誠〜（仮定）|まことに〜ば|本当に〜ならば|誠有此事、当改之。＝本当にこのことがあるなら改めるべきだ。|まことに此の事有らば、まさにこれを改むべし。
+B|句形|仮定|向使〜|さきにもし〜ば|以前もし〜していたなら|向使早帰、無此患。＝あの時早く帰っていたら、この災いはなかっただろう。|さきにもし早く帰らば、此の患ひ無からん。
+A|句形|詠嘆|嗚呼〜|ああ〜|ああ〜|嗚呼、惜哉。＝ああ、惜しいことだ。|ああ、惜しいかな。
+B|句形|詠嘆|噫〜|ああ〜|ああ〜|噫、難矣。＝ああ、難しいものだ。|ああ、難し。
+S|句形|手段|以 A B|AをもってBす|AによってBする|以筆記之。＝筆でそれを書く。|筆をもってこれを記す。
+A|句形|対象・場所|A 於 B（対象）|BにAす|Bで・BにAする|学於師。＝先生に学ぶ。|師に学ぶ。
+A|句形|起点|自 A 至 B|AよりBに至る|AからBまで|自朝至暮。＝朝から晩まで。|朝より暮れに至る。
+A|句形|起点|従 A 来|Aより来たる|Aから来る|従東来。＝東から来る。|東より来たる。
+A|句形|原因|由 A|Aによる|Aが原因である|禍由己。＝災いは自分に起因する。|禍は己による。
+A|句形|範囲|及 A|Aに及ぶ|Aまで達する|恩及民。＝恩恵が民にまで及ぶ。|恩は民に及ぶ。
+S|句形|可能|得〜|〜するを得|〜することができる|得見君。＝あなたに会うことができる。|君を見るを得。
+A|句形|不可能|不得〜|〜するを得ず|〜できない|不得入。＝入ることができない。|入るを得ず。
+S|句形|手段・理由|所以〜|〜するゆゑん|〜する理由・手段|此所以勝也。＝これが勝つ理由である。|此れ勝つゆゑんなり。
+A|句形|反語|何必〜|なんぞ必ずしも〜ん|どうして必ず〜する必要があるか|何必争。＝どうして争う必要があろうか。|なんぞ必ずしも争はん。
+S|句形|限定|唯 A 是 B|ただAをこれBす|ただAだけをBする|唯命是従。＝ただ命令に従う。|ただ命をこれ従ふ。
+A|句形|譲歩|雖 A 而 B|AといへどもB|AであるがB|雖貧而楽。＝貧しいが楽しんでいる。|貧しといへども楽しむ。
+S|句形|判断|A 者 B 也|AはBなり|AはBである|仁者徳也。＝仁とは徳である。|仁は徳なり。
+S|句形|疑問|何 A 為|なんぞAせん|なぜAするのか|何泣為。＝なぜ泣くのか。|なんぞ泣かん。
+A|句形|選択|与其 A 孰若 B|其のAせんよりはBせんにはいづれぞ|AするよりBする方がよい|与其待、孰若往。＝待つより行く方がよい。|其の待たんよりは、往かんにはいづれぞ。
+A|副詞|時間|須臾|しゅゆ|わずかな時間・しばらく|須臾而帰。＝しばらくして帰る。|須臾にして帰る。
+A|副詞|時間|未幾|いまだいくばくならず|ほどなく|未幾、客至。＝ほどなく客が来た。|いまだいくばくならずして、客至る。
+S|副詞|確認|果|はたして|予想どおり・本当に|果如其言。＝予想どおりその言葉のとおりだった。|はたして其の言のごとし。
+A|副詞|時間|未久|いまだひさしからず|間もなく・まだ長くない|未久、又来。＝ほどなくまた来た。|いまだ久しからずして、また来たる。
+A|副詞|仮定|苟|いやしくも|もし・仮に|苟有道、可行。＝もし方法があれば実行できる。|いやしくも道有らば、行ふべし。
+A|副詞|評価|幸|さいはひに|幸運にも|幸得免。＝幸いにも免れることができた。|さいはひに免るるを得。
+A|副詞|評価|妄|みだりに|むやみに|妄言。＝むやみに話す。|みだりに言ふ。
+A|副詞|時間|暫|しばらく|少しの間|暫止。＝しばらくやめる。|しばらく止む。
+A|副詞|時間|久|ひさしく|長い間|久居此地。＝長い間この地に住む。|久しく此の地に居る。
+A|副詞|程度|多|おほく|多く・大部分|人多好利。＝人は多くが利益を好む。|人多く利を好む。
+A|副詞|程度|少|すこしく|少し|少休。＝少し休む。|少しく休む。
+A|副詞|時間|新|あらたに|新たに|新得書。＝新たに本を得た。|新たに書を得。
+A|副詞|範囲|并|あはせて|一緒に・併せて|并取二書。＝二冊の本を一緒に取る。|あはせて二書を取る。
+A|副詞|限定|僅|わづかに|わずかに|僅得一人。＝わずかに一人を得た。|わづかに一人を得。
+A|副詞|強調|偏|ひとへに|ひたすら・一方に偏って|偏信一人。＝一人だけを信じる。|ひとへに一人を信ず。
+A|副詞|反復|再|ふたたび|再び・二度|再問之。＝もう一度尋ねる。|ふたたびこれを問ふ。
+A|副詞|時間|初|はじめ|初めは|初不知。＝初めは知らなかった。|初め知らず。
+B|副詞|時間|頃者|このごろ|近ごろ|頃者多雨。＝近ごろ雨が多い。|頃者雨多し。
+B|副詞|態度|姑|しばらく|ひとまず|姑待之。＝ひとまず待て。|しばらくこれを待て。
+A|副詞|強調|聊|いささか|少し・ひとまず|聊述其意。＝少しその考えを述べる。|いささか其の意を述ぶ。
+A|副詞|時間|即|すなはち|すぐに・そのまま|即往。＝すぐに行く。|すなはち往く。
+S|動詞|同字異訓|説|よろこぶ／とく／すすむ|喜ぶ／説明する／説き勧める|王説。＝王が喜んだ。|王よろこぶ。
+S|動詞|多義語|謝|しゃす|謝る・辞退する・感謝する|謝其過。＝その過ちを謝る。|其の過ちを謝す。
+S|動詞|同字異訓|過|すぐ／よぎる／あやまつ|通り過ぎる／訪ねる／過ちを犯す|過其門。＝その門を通り過ぎる。|其の門を過ぐ。
+S|動詞|多義語|辞|じす|断る・別れを告げる|辞其賞。＝その褒美を辞退する。|其の賞を辞す。
+S|動詞|同字異訓|与|あたふ／くみす|与える／味方する|与之書。＝彼に本を与える。|これに書を与ふ。
+S|動詞|同字異訓|易|かふ／あなどる|交換する／軽く見る|以金易書。＝金銭で本と交換する。|金をもって書に易ふ。
+S|動詞|移動|就|つく|近づく・就く|就其位。＝その地位に就く。|其の位に就く。
+S|動詞|同字異訓|見|みる／まみゆ／あらはる|見る／面会する／現れる|星見於天。＝星が空に現れる。|星天に見る。
+S|動詞|移動|如|ゆく|〜へ行く|如斉。＝斉へ行く。|斉に如く。
+S|動詞|発言|謂|いふ|言う・〜と思う|謂之善。＝それを良いと言う。|これを善と謂ふ。
+A|動詞|発言|白|まうす|申し上げる|白其事於王。＝王にそのことを申し上げる。|其の事を王に白す。
+S|動詞|知覚|聞|きく|聞く・耳にする|聞其名。＝その名を聞く。|其の名を聞く。
+S|動詞|発言|語|かたる|語る・告げる|語之以事。＝彼にその事情を語る。|これに語るに事をもってす。
+A|動詞|発言|告|つぐ|告げる|告我其由。＝私にその理由を告げる。|我に其の由を告ぐ。
+A|動詞|発言|問|とふ|尋ねる|問其故。＝その理由を尋ねる。|其の故を問ふ。
+S|動詞|発言|対|こたふ|答える|対曰、然。＝答えてそのとおりだと言った。|対へて曰はく、然りと。
+A|動詞|発言|曰|いはく|言うことには|子曰、可也。＝先生がよいと言った。|子曰はく、可なりと。
+A|動詞|思考|思|おもふ|思う・考える|思其故。＝その理由を考える。|其の故を思ふ。
+S|動詞|思考|察|さつす|よく調べる・見抜く|察其言。＝その言葉をよく調べる。|其の言を察す。
+A|動詞|思考|省|かへりみる|反省する|日省其身。＝毎日自分を省みる。|日に其の身を省みる。
+A|動詞|思考|顧|かへりみる|振り返る・気にかける|顧其後。＝後ろを振り返る。|其の後ろを顧みる。
+S|動詞|思考|覚|さとる|気づく|覚其非。＝その誤りに気づく。|其の非を覚る。
+S|動詞|思考|悟|さとる|理解する・悟る|悟其理。＝その道理を悟る。|其の理を悟る。
+A|動詞|思考|疑|うたがふ|疑う|疑其言。＝その言葉を疑う。|其の言を疑ふ。
+S|動詞|感情|欲|ほっす|欲する・〜したいと思う|欲帰郷。＝故郷に帰りたいと思う。|郷に帰らんと欲す。
+S|動詞|感情|悪|にくむ|嫌う|悪其行。＝その行いを嫌う。|其の行ひを悪む。
+A|動詞|感情|憎|にくむ|憎む|憎不義。＝不義を憎む。|不義を憎む。
+A|動詞|感情|怨|うらむ|恨む|不怨人。＝人を恨まない。|人を怨まず。
+A|動詞|感情|憂|うれふ|心配する|憂其病。＝その病気を心配する。|其の病を憂ふ。
+A|動詞|感情|患|うれふ|心配する|患其不足。＝その不足を心配する。|其の足らざるを患ふ。
+A|動詞|感情|恥|はづ|恥じる|恥其不学。＝学ばないことを恥じる。|其の学ばざるを恥づ。
+A|動詞|感情|惜|をしむ|惜しむ|惜其才。＝その才能を惜しむ。|其の才を惜しむ。
+S|動詞|行動|求|もとむ|求める|求賢人。＝賢人を求める。|賢人を求む。
+A|動詞|行動|索|もとむ|探し求める|索其書。＝その本を探す。|其の書を索む。
+S|動詞|行動|取|とる|取る・採用する|取其善。＝その良いところを採用する。|其の善を取る。
+S|動詞|行動|捨|すつ|捨てる|捨其悪。＝その悪いところを捨てる。|其の悪を捨つ。
+A|動詞|行動|挙|あぐ|挙げる・推薦する|挙賢者。＝賢者を推薦する。|賢者を挙ぐ。
+A|動詞|行動|薦|すすむ|推薦する|薦其友。＝友を推薦する。|其の友を薦む。
+A|動詞|行動|進|すすむ|進む・差し出す|進其書。＝その書を差し出す。|其の書を進む。
+A|動詞|行動|退|しりぞく|退く|退而自省。＝退いて反省する。|退きて自ら省みる。
+S|動詞|移動|去|さる|立ち去る・離れる|去其国。＝その国を去る。|其の国を去る。
+S|動詞|移動|至|いたる|到着する|至其家。＝その家に着く。|其の家に至る。
+A|動詞|移動|適|ゆく|〜に行く|適楚。＝楚へ行く。|楚に適く。
+S|動詞|行動|従|したがふ|従う|従師之教。＝師の教えに従う。|師の教へに従ふ。
+A|動詞|行動|背|そむく|背く・違反する|背其約。＝約束に背く。|其の約に背く。
+A|動詞|行動|棄|すつ|捨てる・見捨てる|棄其子。＝その子を見捨てる。|其の子を棄つ。
+S|動詞|政治|治|をさむ|治める|治国。＝国を治める。|国を治む。
+S|動詞|政治|事|つかふ|仕える|事其君。＝君主に仕える。|其の君に事ふ。
+A|動詞|政治|仕|つかふ|仕える・官職に就く|仕於朝。＝朝廷に仕える。|朝に仕ふ。
+A|動詞|政治|諫|いさむ|諫める|諫其君。＝君主を諫める。|其の君を諫む。
+A|動詞|政治|討|うつ|討伐する|討逆臣。＝反逆の臣下を討伐する。|逆臣を討つ。
+A|動詞|政治|伐|うつ|攻める|伐敵国。＝敵国を攻める。|敵国を伐つ。
+S|動詞|授受・敬語|賜|たまふ|目上が与える|王賜之金。＝王が彼に金を与える。|王これに金を賜ふ。
+A|動詞|授受・敬語|奉|たてまつる|差し上げる|奉書於君。＝君主に書を差し上げる。|書を君に奉る。
+A|動詞|授受・敬語|蒙|かうむる|受ける|蒙其恩。＝恩を受ける。|其の恩を蒙る。
+A|動詞|授受・敬語|謁|えつす|目上に面会する|謁其君。＝君主に面会する。|其の君に謁す。
+A|動詞|授受・敬語|拝|はいす|拝礼する・拝受する|拝其命。＝その命令を謹んで受ける。|其の命を拝す。
+S|動詞|行動|尽|つくす|使い果たす・尽くす|尽其力。＝力を尽くす。|其の力を尽くす。
+A|動詞|行動|成|なす|成し遂げる|成其志。＝志を成し遂げる。|其の志を成す。
+S|動詞|行動|置|おく|置く・放っておく|置之不問。＝放置して尋ねない。|これを置きて問はず。
+A|動詞|行動|遇|あふ|出会う・待遇する|遇故人。＝旧友に出会う。|故人に遇ふ。
+A|動詞|思考|志|こころざす|志す|志於学。＝学問を志す。|学に志す。
+A|動詞|思考|識|しる|知る・見分ける|識其人。＝その人を知る。|其の人を識る。
+A|動詞|発言|陳|のぶ|述べる|陳其意。＝その考えを述べる。|其の意を陳ぶ。
+A|動詞|行動|救|すくふ|救う|救其民。＝その民を救う。|其の民を救ふ。
+A|動詞|行動|用|もちふ|用いる・登用する|用賢人。＝賢人を登用する。|賢人を用ふ。
+A|動詞|行動|弁|わきまふ|識別する|弁是非。＝正誤を見分ける。|是非を弁ふ。
+A|動詞|行動|誅|ちゅうす|罪を責める・処罰する|誅逆臣。＝反逆した臣下を処罰する。|逆臣を誅す。
+A|動詞|行動|修|をさむ|身につける・修める|修其徳。＝その徳を修める。|其の徳を修む。
+A|動詞|発言|許|ゆるす|許す・承諾する|許其請。＝その願いを許す。|其の請ひを許す。
+S|形容詞|評価|善|よし|良い|其言善。＝その言葉は良い。|其の言善し。
+S|形容詞|評価|悪|あし|悪い|其行悪。＝その行いは悪い。|其の行ひ悪し。
+S|形容詞|人物|賢|けんなり|賢い・徳がある|其人賢。＝その人は賢い。|其の人賢なり。
+A|形容詞|人物|愚|おろかなり|愚かだ|其計愚。＝その計画は愚かだ。|其の計愚かなり。
+A|形容詞|程度|寡|すくなし|少ない|其友寡。＝その友は少ない。|其の友寡なし。
+A|形容詞|程度|鮮|すくなし|少ない・めったにない|知者鮮。＝知る人は少ない。|知る者鮮なし。
+S|形容詞|程度|難|かたし|難しい|其事難。＝そのことは難しい。|其の事難し。
+S|形容詞|程度|易|やすし|容易だ|言易行難。＝言うのは容易で行うのは難しい。|言ふは易く行ふは難し。
+A|形容詞|身分|賤|いやし|身分が低い・卑しい|其位賤。＝その地位は低い。|其の位賤し。
+A|形容詞|身分|貴|たふとし|身分が高い・尊い|徳貴。＝徳は尊い。|徳貴し。
+S|形容詞|状態|貧|まづし|貧しい|家貧。＝家が貧しい。|家貧し。
+S|形容詞|状態|富|とむ|富んでいる|国富。＝国が富んでいる。|国富む。
+A|形容詞|状態|困|くるしむ|困窮している|民困。＝民が困窮している。|民困しむ。
+A|形容詞|状態|安|やすし|安らかだ|民安。＝民が安らかだ。|民安し。
+S|形容詞|評価|正|ただし|正しい|其心正。＝その心は正しい。|其の心正し。
+A|形容詞|評価|邪|よこしまなり|正しくない・よこしま|其心邪。＝その心はよこしまだ。|其の心邪なり。
+A|形容詞|評価|直|なほし|まっすぐだ・正直だ|其人直。＝その人は正直だ。|其の人直し。
+A|形容詞|状態|危|あやふし|危険だ|国危。＝国が危うい。|国危ふし。
+A|形容詞|状態|疾|はやし|速い|其馬疾。＝その馬は速い。|其の馬疾し。
+A|形容詞|状態|遅|おそし|遅い|其歩遅。＝その歩みは遅い。|其の歩み遅し。
+A|形容詞|状態|寛|ひろし|広い・寛大だ|其心寛。＝その心は寛大だ。|其の心寛し。
+A|形容詞|状態|狭|せまし|狭い|其道狭。＝その道は狭い。|其の道狭し。
+A|形容詞|評価|厚|あつし|厚い・手厚い|其恩厚。＝その恩は厚い。|其の恩厚し。
+A|形容詞|評価|薄|うすし|薄い・乏しい|其徳薄。＝その徳は乏しい。|其の徳薄し。
+A|形容詞|評価|美|うつくし|美しい・立派だ|其文美。＝その文章は美しい。|其の文美し。
+A|形容詞|評価|醜|みにくし|醜い|其容醜。＝その容貌は醜い。|其の容醜し。
+A|形容詞|程度|甚|はなはだし|程度がひどい|其病甚。＝その病気は重い。|其の病甚だし。
+A|形容詞|状態|足|たる|十分である|食足。＝食料が十分にある。|食足る。
+A|形容詞|状態|労|つかる|疲れている|民労。＝民が疲れている。|民労る。
+A|形容詞|評価|不肖|ふせうなり|父祖に似ず劣る|其子不肖。＝その子は父祖に及ばず劣る。|其の子不肖なり。
+S|接続語|応答|然|しかり|そのとおりだ|対曰、然。＝答えてそのとおりだと言った。|対へて曰はく、然りと。
+S|接続語|承接|然則|しからばすなはち|そうであれば|然則可行。＝それなら実行できる。|しからばすなはち行ふべし。
+S|接続語|逆接|然而|しかれども|しかし|然而未成。＝しかしまだ完成していない。|しかれどもいまだ成らず。
+S|接続語|原因|故|ゆゑに|だから・それゆえ|故不可怠。＝だから怠ってはいけない。|ゆゑに怠るべからず。
+S|接続語|原因|是以|ここをもって|このため・だから|是以民悦。＝このため民が喜んだ。|ここをもって民悦ぶ。
+S|接続語|承接|於是|ここにおいて|そこで|於是発兵。＝そこで兵を出した。|ここにおいて兵を発す。
+A|接続語|逆接|雖然|しかりといへども|そうではあるが|雖然、不可止。＝そうではあるが、やめられない。|しかりといへども、止むべからず。
+A|接続語|承接|既而|すでにして|その後・やがて|既而雨止。＝やがて雨がやんだ。|すでにして雨止む。
+S|接続語|添加・逆接|而|しかして／しかも|そして／しかし|而人不知。＝しかし人は知らない。|しかも人知らず。
+A|接続語|原因|以故|このゆゑに|このため|以故不行。＝このため実行しなかった。|この故に行はず。
+A|接続語|原因|是故|このゆゑに|このため|是故君子慎之。＝このため君子はそれを慎む。|この故に君子これを慎む。
+A|接続語|承接|於此|ここにおいて|ここで・このとき|於此知之。＝ここでそれを知った。|ここにおいてこれを知る。
+A|接続語|転換|至於|〜にいたる|〜に至っては|至於治国、尤難。＝国を治めることとなると特に難しい。|国を治むるに至りては、もっとも難し。
+A|接続語|提示|且夫|かつそれ|そもそも・そのうえ|且夫民不可欺。＝そもそも民を欺いてはならない。|かつそれ民は欺くべからず。
+S|接続語|提示|夫|それ|そもそも|夫学貴有恒。＝そもそも学問は継続が大切だ。|それ学は恒有るを貴ぶ。
+A|接続語|条件|不然|しからず|そうでなければ|不然、必敗。＝そうでなければ必ず敗れる。|しからずんば、必ず敗れん。
+A|接続語|条件|若夫|かの〜のごときは|〜については・さて〜は|若夫治国、在得人。＝国を治めるには人材を得ることにある。|かの国を治むるがごときは、人を得るに在り。
+A|接続語|添加|加之|これにくはふるに|そのうえ|加之、天雨。＝そのうえ雨が降った。|これに加ふるに、天雨ふる。
+A|接続語|原因|因|よって|そこで・それによって|因問其故。＝そこでその理由を尋ねた。|よって其の故を問ふ。
+A|接続語|承接|遂|つひに|その結果・とうとう|遂去其国。＝その結果、その国を去った。|つひに其の国を去る。
+B|接続語|転換|抑|そもそも|そもそも・それとも|抑亦有故乎。＝そもそも理由があるのか。|そもそもまた故有るか。
+A|接続語|提示|凡|およそ|一般に|凡人皆有過。＝一般に人は皆過ちがある。|およそ人皆過ち有り。
+A|接続語|逆接|顧|ただし|ただし・しかし|顧力不足。＝ただし力が足りない。|ただし力足らず。
+A|接続語|添加|又且|またかつ|そのうえ|又且有患。＝そのうえ心配事がある。|またかつ患ひ有り。
+A|接続語|承接|由是|これにより|これによって|由是知之。＝これによってそれを知った。|これによりてこれを知る。
+S|代名詞・指示語|一人称|吾|われ|私|吾不知。＝私は知らない。|吾知らず。
+S|代名詞・指示語|一人称|我|われ|私|我欲学。＝私は学びたい。|我学ばんと欲す。
+A|代名詞・指示語|一人称|余|われ|私|余好書。＝私は本が好きだ。|余書を好む。
+A|代名詞・指示語|一人称|予|われ|私|予聞之。＝私はそれを聞いた。|予これを聞く。
+A|代名詞・指示語|一人称|朕|ちん|私（皇帝の自称）|朕知之。＝私はそれを知っている。|朕これを知る。
+S|代名詞・指示語|二人称|汝|なんぢ|お前・あなた|汝知之乎。＝あなたはそれを知っているか。|汝これを知るか。
+S|代名詞・指示語|二人称|爾|なんぢ|お前・あなた|爾当学。＝あなたは学ぶべきだ。|爾まさに学ぶべし。
+A|代名詞・指示語|二人称|若|なんぢ|お前|若欲何。＝お前は何を望むか。|若何をか欲する。
+A|代名詞・指示語|二人称|而|なんぢ|お前|而父在。＝お前の父がいる。|而の父在り。
+A|代名詞・指示語|二人称|子|し|あなた・先生|子何言。＝あなたは何を言うのか。|子何をか言ふ。
+S|代名詞・指示語|三人称・指示|之|これ|それ・彼|知之。＝それを知る。|これを知る。
+S|代名詞・指示語|三人称・指示|其|その|その・彼の|読其書。＝その本を読む。|其の書を読む。
+S|代名詞・指示語|近称|此|これ|これ・この|此吾友。＝これは私の友である。|此れ吾が友なり。
+S|代名詞・指示語|近称|是|これ|これ・この|是吾意。＝これが私の意志である。|是れ吾が意なり。
+A|代名詞・指示語|近称|斯|これ|これ・この|斯人賢。＝この人は賢い。|斯の人賢なり。
+A|代名詞・指示語|遠称|彼|かれ|あの人・あれ|彼不知。＝あの人は知らない。|彼知らず。
+A|代名詞・指示語|遠称|夫|かの|あの|夫人賢。＝あの人は賢い。|かの人賢なり。
+A|代名詞・指示語|反身|己|おのれ|自分自身|知己。＝自分自身を知る。|己を知る。
+A|代名詞・指示語|疑問|何|なに|何|何欲。＝何を望むのか。|何をか欲する。
+A|代名詞・指示語|疑問|孰|たれ|誰・どちら|孰来。＝誰が来るか。|孰か来たる。
+S|名詞・重要熟語|人物|百姓|ひゃくせい|人民・庶民|百姓皆悦。＝人民は皆喜んだ。|百姓皆悦ぶ。
+A|名詞・重要熟語|人物|匹夫|ひっぷ|一介の男子・身分のない人|匹夫有志。＝一介の男子にも志がある。|匹夫志有り。
+A|名詞・重要熟語|人物|丈夫|ぢゃうふ|成人男子・立派な男子|丈夫有志。＝立派な男子には志がある。|丈夫志有り。
+A|名詞・重要熟語|身分|布衣|ふい|官職にない庶民|身為布衣。＝身は庶民である。|身は布衣と為る。
+S|名詞・重要熟語|人物|左右|さゆう|側近・近習|問諸左右。＝側近たちに尋ねる。|これを左右に問ふ。
+A|名詞・重要熟語|政治|社稷|しゃしょく|国家・朝廷|守社稷。＝国家を守る。|社稷を守る。
+S|名詞・重要熟語|人物|君子|くんし|徳のある人物|君子好学。＝君子は学問を好む。|君子学を好む。
+S|名詞・重要熟語|人物|小人|せうじん|徳の低い者|小人好利。＝小人は利益を好む。|小人利を好む。
+A|名詞・重要熟語|人物|聖人|せいじん|徳や知恵が最高の人物|聖人愛民。＝聖人は民を愛する。|聖人民を愛す。
+A|名詞・重要熟語|人物|賢者|けんじゃ|賢明な人物|求賢者。＝賢者を求める。|賢者を求む。
+A|名詞・重要熟語|人物|門人|もんじん|弟子|門人問之。＝弟子がそれを尋ねた。|門人これを問ふ。
+A|名詞・重要熟語|人物|弟子|ていし|弟子・門弟|弟子皆集。＝弟子が皆集まる。|弟子皆集まる。
+A|名詞・重要熟語|人物|故人|こじん|旧友・昔からの友人|遇故人。＝旧友に会う。|故人に遇ふ。
+A|名詞・重要熟語|人物|客|かく|客・食客|客至。＝客が来た。|客至る。
+A|名詞・重要熟語|政治|諸侯|しょこう|各地の領主|諸侯来朝。＝諸侯が朝廷に来る。|諸侯来朝す。
+A|名詞・重要熟語|政治|天子|てんし|皇帝・最高統治者|天子愛民。＝天子は民を愛する。|天子民を愛す。
+A|名詞・重要熟語|政治|相|しゃう|宰相・君主を補佐する高官|相諫王。＝宰相が王を諫める。|相王を諫む。
+A|名詞・重要熟語|政治|臣|しん|臣下|臣事君。＝臣下は君主に仕える。|臣君に事ふ。
+A|名詞・重要熟語|政治|官|くわん|官職・役人|辞其官。＝官職を辞す。|其の官を辞す。
+S|名詞・重要熟語|思想|仁|じん|思いやり・人を愛する徳|仁者愛人。＝仁者は人を愛する。|仁者人を愛す。
+S|名詞・重要熟語|思想|義|ぎ|道理・正しい行い|重義軽利。＝義を重んじ利益を軽んじる。|義を重んじ利を軽んず。
+S|名詞・重要熟語|思想|礼|れい|礼儀・社会規範|守礼。＝礼を守る。|礼を守る。
+S|名詞・重要熟語|思想|道|みち|道理・人が進むべき道|求其道。＝その道理を求める。|其の道を求む。
+A|名詞・重要熟語|思想|徳|とく|道徳的な人格・徳|修其徳。＝その徳を修める。|其の徳を修む。
+A|名詞・重要熟語|思想|孝|かう|親への孝行|孝為本。＝孝行が根本である。|孝は本と為る。
+A|名詞・重要熟語|思想|忠|ちゅう|誠実さ・忠義|尽其忠。＝忠義を尽くす。|其の忠を尽くす。
+A|名詞・重要熟語|思想|信|しん|信義・誠実さ|守信。＝信義を守る。|信を守る。
+A|名詞・重要熟語|時間|旦暮|たんぼ|朝夕|旦暮読書。＝朝夕に本を読む。|旦暮書を読む。
+A|名詞・重要熟語|抽象|所以|ゆゑん|理由・根拠|知其所以。＝その理由を知る。|其の所以を知る。
+A|名詞・重要熟語|抽象|所謂|いはゆる|世に言う・いわゆる|此所謂仁也。＝これがいわゆる仁である。|此れいはゆる仁なり。
+S|助字・置き字|置き字|而（接続）|読まない（〜て）|順接・逆接などの接続を示す|学而知。＝学んで知る。|学びて知る。
+S|助字・置き字|置き字|於|読まない（に・より）|対象・場所・比較などを示す|学於師。＝師に学ぶ。|師に学ぶ。
+S|助字・置き字|置き字|于|読まない（に）|対象・場所・方向などを示す|至于都。＝都に至る。|都に至る。
+S|助字・置き字|置き字|焉（文末）|読まない|文末の断定・状態を示す|有賢人焉。＝賢人がいる。|賢人有り。
+S|助字・置き字|置き字|矣|読まない|文末の完了・断定などを示す|事成矣。＝事が成し遂げられた。|事成れり。
+A|助字・置き字|置き字|兮|読まない|詩歌の調子・感動を示す|風起兮雲飛。＝風が起こり雲が飛ぶ。|風起こり雲飛ぶ。
+A|助字・置き字|置き字|乎（場所）|読まない（に）|場所・対象などを示す|遊乎山中。＝山中で遊ぶ。|山中に遊ぶ。
+S|助字・置き字|文末|乎（疑問）|か／や|疑問／反語を示す|子知之乎。＝あなたはそれを知っているか。|子これを知るか。
+S|助字・置き字|文末|也|なり|断定を示す|此道也。＝これが道である。|此れ道なり。
+A|助字・置き字|文末|哉|かな／や|詠嘆／反語を示す|美哉。＝なんと美しいことか。|美しいかな。
+A|助字・置き字|文末|邪|か／や|疑問／反語を示す|然邪。＝そうなのか。|然るか。
+A|助字・置き字|文末|耶|か／や|疑問／反語を示す|真耶。＝本当なのか。|真なるか。
+A|助字・置き字|文末|与（疑問）|か／や|疑問／詠嘆を示す|然与。＝そうなのか。|然るか。
+S|助字・置き字|形式語|者|もの／は|人・もの／話題の提示|学者多。＝学ぶ人が多い。|学ぶ者多し。
+S|助字・置き字|形式語|所|ところ|動作の対象・場所などを名詞化|所見多。＝見たものが多い。|見る所多し。
+S|助字・置き字|助字|之（連体）|の|連体修飾・所有|君子之道。＝君子の道。|君子の道。
+A|助字・置き字|助字|之（主述）|の|主語と述語を結び名詞化などを示す|民之困。＝民が困窮すること。|民の困しむ。
+S|助字・置き字|助字|以|もって|手段・理由・対象を示す|以力勝。＝力によって勝つ。|力をもって勝つ。
+A|助字・置き字|助字|為|ために|目的・対象を示す|為民治国。＝民のために国を治める。|民のために国を治む。
+A|助字・置き字|助字|与|と|共同・並列|与友読書。＝友と本を読む。|友と書を読む。
+A|助字・置き字|助字|及|および|並列|父及子。＝父と子。|父および子。
+A|助字・置き字|助字|諸（兼詞）|これを〜に|之於の意味を含む|問諸師。＝それを師に尋ねる。|これを師に問ふ。
+B|助字・置き字|助字|盍（兼詞）|なんぞ〜ざる|何不に相当する|盍学。＝学んではどうか。|なんぞ学ばざる。
+A|助字・置き字|文末|已矣|やんぬるかな|もうおしまいだ|已矣、吾老。＝もうおしまいだ、私は老いた。|やんぬるかな、吾老いたり。
+A|助字・置き字|助字|所為|なすところ|行うこと・行為|察其所為。＝その行いを調べる。|其のなす所を察す。
 </script>
 <script>
 (()=>{
@@ -211,7 +475,8 @@ B|副詞|程度|極|きはめて|非常に・きわめて|極寒。＝きわめ�
 const data=document.querySelector('#content').textContent.trim().split('\n').map((line,i)=>{const [rank,type,topic,term,reading,meaning,example,exampleReading]=line.split('|');return {id:type+':'+term,rank,type,topic,term,reading,meaning,example,exampleReading,i}});
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key='kanbun-progress-v1',day=86400000;let records={},saved=true;try{records=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{saved=false}
-let tab='cards',type='all',rank='all',scope='all',order='priority',mode='meaning',limit='20',search='',queue=[],pos=0,reveal=false,choice=null,options=[],history=[],quizStates=new Map();
+const categories=[...new Set(data.map(d=>d.type))];
+let tab='cards',type='all',topic='all',rank='all',scope='all',order='priority',mode='meaning',limit='20',search='',queue=[],pos=0,reveal=false,choice=null,options=[],history=[],quizStates=new Map();
 const bookmarkKey='kanbun-bookmarks-v1';let bookmarks=new Set();
 try{const b=JSON.parse(localStorage.getItem(bookmarkKey)||'[]');if(Array.isArray(b))bookmarks=new Set(b.filter(id=>data.some(d=>d.id===id)))}catch{}
 function saveBookmarks(){try{localStorage.setItem(bookmarkKey,JSON.stringify([...bookmarks]));return true}catch{return false}}
@@ -220,7 +485,7 @@ function toggleBookmark(id){const d=data.find(d=>d.id===id);if(!d)return;if(book
 const rec=d=>records[d.id]||{correct:0,wrong:0,streak:0,next:0,last:''};const mastered=d=>rec(d).streak>=2,missed=d=>rec(d).last==='wrong',due=d=>!!rec(d).last&&rec(d).next<=Date.now();
 function save(){try{localStorage.setItem(key,JSON.stringify(records));saved=true}catch{saved=false}}
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function filtered(){return data.filter(d=>(type==='all'||type===d.type)&&(rank==='all'||rank===d.rank)&&(scope==='all'||scope==='bookmarked'&&bookmarks.has(d.id)||scope==='missed'&&missed(d)||scope==='due'&&due(d)||scope==='new'&&!rec(d).last||scope==='unmastered'&&!mastered(d)))}
+function filtered(){return data.filter(d=>(type==='all'||type===d.type)&&(topic==='all'||topic===d.topic)&&(rank==='all'||rank===d.rank)&&(scope==='all'||scope==='bookmarked'&&bookmarks.has(d.id)||scope==='missed'&&missed(d)||scope==='due'&&due(d)||scope==='new'&&!rec(d).last||scope==='unmastered'&&!mastered(d)))}
 function sorted(a){return order==='random'?shuffle(a):[...a].sort((a,b)=>'SAB'.indexOf(a.rank)-'SAB'.indexOf(b.rank)||a.i-b.i)}
 function mark(d,ok){let r={...rec(d)};if(ok){r.correct++;r.streak++;r.last='right';r.next=Date.now()+day*[1,3,7,14,30][Math.min(r.streak-1,4)]}else{r.wrong++;r.streak=0;r.last='wrong';r.next=Date.now()}records[d.id]=r;history.push({id:d.id,ok});save()}
 function bar(n,total){return `<div class="bar"><i style="width:${total?100*n/total:0}%"></i></div>`}
@@ -231,26 +496,27 @@ function gotoQuiz(index){pos=Math.max(0,Math.min(queue.length,index));reveal=fal
 function next(){if(tab==='quiz'){gotoQuiz(pos+1);return}pos++;reveal=false;choice=null;options=[];render()}
 function quizAnswer(value){if(tab!=='quiz'||pos>=queue.length||choice!==null)return;const d=queue[pos];choice=value;quizStates.set(pos,{choice,options:[...options]});if(value==='__skip__'){history.push({id:d.id,ok:null,skipped:true})}else{mark(d,value===d.id)}render();window.scrollTo(0,0)}
 function quizDock(answered){return `<div class="next-dock"><div class="next-dock-inner"><button class="btn secondary previous-btn" data-action="previous" ${pos===0?'disabled':''}>← 前の問題</button><button class="btn" data-action="${answered?'next':'quizskip'}">${answered?(pos===queue.length-1?'結果を見る':'次の問題 →'):'スキップ・解答を見る'}</button></div></div>`}
-function select(id,value,items){return `<select id="${id}" aria-label="${({type:'分野',rank:'頻出度',scope:'学習状況',order:'順序',mode:'出題形式',limit:'出題数'})[id]}">${items.map(([v,l])=>`<option value="${v}" ${value===v?'selected':''}>${l}</option>`).join('')}</select>`}
-function filters(){return `<div class="filters">${select('type',type,[['all','句形＋副詞'],['句形','句形のみ'],['副詞','副詞のみ']])}${select('rank',rank,[['all','全ランク'],['S','S 最優先'],['A','A 頻出'],['B','B 発展']])}${select('scope',scope,[['all','全項目'],['bookmarked','ブックマークのみ'],['missed','間違いのみ'],['due','復習期限到来'],['new','未学習のみ'],['unmastered','未習得のみ']])}${tab!=='list'?select('order',order,[['priority','頻出度順'],['random','ランダム']]):''}${tab==='quiz'?select('mode',mode,[['meaning','読み・意味を選ぶ'],['reading','読み方を選ぶ'],['context','例文の意味を選ぶ']])+select('limit',limit,[['10','10問'],['20','20問'],['all','全問']]):''}</div>`}
+function select(id,value,items){return `<select id="${id}" aria-label="${({type:'分野',topic:'小分類',rank:'頻出度',scope:'学習状況',order:'順序',mode:'出題形式',limit:'出題数'})[id]}">${items.map(([v,l])=>`<option value="${v}" ${value===v?'selected':''}>${l}</option>`).join('')}</select>`}
+function filters(){return `<div class="filters">${select('type',type,[['all','全分野'],...categories.map(t=>[t,t])])}${select('topic',topic,[['all','全小分類'],...[...new Set(data.filter(d=>type==='all'||type===d.type).map(d=>d.topic))].map(t=>[t,t])])}${select('rank',rank,[['all','全ランク'],['S','S 最優先'],['A','A 頻出'],['B','B 発展']])}${select('scope',scope,[['all','全項目'],['bookmarked','ブックマークのみ'],['missed','間違いのみ'],['due','復習期限到来'],['new','未学習のみ'],['unmastered','未習得のみ']])}${tab!=='list'?select('order',order,[['priority','頻出度順'],['random','ランダム']]):''}${tab==='quiz'?select('mode',mode,[['meaning','読み・意味を選ぶ'],['reading','読み方を選ぶ'],['context','例文の意味を選ぶ'],['writing','書き下し文を選ぶ']])+select('limit',limit,[['10','10問'],['20','20問'],['all','全問']]):''}</div>`}
 function label(d){return `<span class="rank ${d.rank}">${d.rank}</span> <span class="muted">${d.type} · ${d.topic}</span>`}
 const readingPairs={"句形:莫〜":[["〜するはなし","誰も〜しない"],["〜するなかれ","〜するな"]],"句形:孰〜":[["いづれか〜","どちらが〜か"],["たれか〜","誰が〜か"]],"句形:願〜":[["ねがはくは〜んことを","〜したい・〜することを願う"],["ねがはくは〜せよ","どうか〜してほしい"]],"句形:請〜":[["こふ〜せん","どうか〜させてほしい"],["こふ〜せよ","どうか〜してほしい"]],"句形:何所〜":[["なんの〜するところぞ","何を〜するのか"],["なにをか〜","何を〜するのか"]],"副詞:且":[["かつ","そのうえ"],["しばらく","ひとまず・当面"]],"副詞:曾":[["かつて","かつて（否定を伴い、強調にも用いる）"],["すなはち","なんと・意外にも"]],"副詞:毎":[["つねに","いつも"],["〜ごとに","〜するたびに"]],"副詞:稍":[["やや","少し"],["やうやく","しだいに"]],"副詞:自":[["おのづから","自然に"],["みづから","自分で"]],"副詞:旋":[["ついで","すぐに・ほどなく"],["たちまち","すぐに・ほどなく"]]};
+Object.assign(readingPairs,{"動詞:説":[["よろこぶ","喜ぶ"],["とく","説明する"],["すすむ","説き勧める"]],"動詞:過":[["すぐ","通り過ぎる"],["よぎる","訪ねる"],["あやまつ","過ちを犯す"]],"動詞:与":[["あたふ","与える"],["くみす","味方する"]],"動詞:易":[["かふ","交換する"],["あなどる","軽く見る"]],"動詞:見":[["みる","見る"],["まみゆ","面会する"],["あらはる","現れる"]],"接続語:而":[["しかして","そして"],["しかも","しかし"]],"助字・置き字:乎（疑問）":[["か","疑問"],["や","反語を示す"]],"助字・置き字:哉":[["かな","詠嘆"],["や","反語を示す"]],"助字・置き字:邪":[["か","疑問"],["や","反語を示す"]],"助字・置き字:耶":[["か","疑問"],["や","反語を示す"]],"助字・置き字:与（疑問）":[["か","疑問"],["や","詠嘆を示す"]],"助字・置き字:者":[["もの","人・もの"],["は","話題の提示"]]});
 function pairsFor(d){return readingPairs[d.id]||[[d.reading,d.meaning]]}
 function pairMarkup(d,readingOnly=false){return `<div class="sense-list">${pairsFor(d).map(([reading,meaning])=>`<div class="sense-row"><span class="sense-reading">${esc(reading)}</span>${readingOnly?'':`<span class="sense-meaning">${esc(meaning)}</span>`}</div>`).join('')}</div>`}
-function optionMarkup(d){return mode==='context'?esc(exampleParts(d)[1]||d.meaning):pairMarkup(d,mode==='reading')}
+function optionMarkup(d){return mode==='writing'?esc(d.exampleReading):mode==='context'?esc(exampleParts(d)[1]||d.meaning):pairMarkup(d,mode==='reading')}
 function detail(d){return `<div class="answer"><div class="eyebrow">読み方と意味</div>${pairMarkup(d)}<div class="example"><div class="eyebrow">確認例文</div><div>${esc(exampleParts(d)[0])}</div><div class="muted">${esc(d.exampleReading)}</div><div>${esc(exampleParts(d)[1]||d.meaning)}</div></div></div>`}
 function questionHeader(d){return `<div class="row"><div>${label(d)}</div><div class="question-meta"><span class="muted">${pos+1} / ${queue.length}</span>${bookmarkButton(d)}</div></div>${bar(pos,queue.length)}`}
 function cards(){let d=queue[pos];return `<div class="panel">${questionHeader(d)}<button class="face" data-action="reveal"><span class="eyebrow">読み方と意味を思い出す</span><span class="term">${esc(d.term)}</span><span class="muted">${reveal?'解答表示中':'タップして解答を表示'}</span></button>${reveal?detail(d)+'<div class="actions"><button class="btn bad" data-action="wrong">× 要復習</button><button class="btn" data-action="right">○ 覚えている</button></div>':'<div class="actions"><button class="btn" data-action="reveal">解答を見る</button></div>'}</div><div class="row"><button class="tiny" data-action="skip">スキップ</button><button class="tiny" data-action="restart">最初から</button></div>`}
 const exampleParts=d=>d.example.split('＝');
-function optionText(d){return mode==='reading'?d.reading:mode==='context'?(exampleParts(d)[1]||d.meaning):d.reading+' ／ '+d.meaning}
-function buildOptions(d){let pool=shuffle(data.filter(x=>x.type===d.type&&x.id!==d.id&&x.reading!==d.reading&&x.topic!==d.topic&&x.meaning!==d.meaning));const seen=new Set([optionText(d)]),a=[d];for(let x of pool){let t=optionText(x);if(!seen.has(t)){a.push(x);seen.add(t)}if(a.length===4)break}return shuffle(a)}
-function quiz(){let d=queue[pos];if(!options.length){options=buildOptions(d);quizStates.set(pos,{choice:null,options:[...options]})}return `<div class="panel">${questionHeader(d)}<div class="face" style="min-height:120px"><div class="eyebrow">${mode==='context'?'次の文の現代語訳':mode==='reading'?'正しい読み方':'正しい読み方と意味'}</div><div class="term">${esc(mode==='context'?exampleParts(d)[0]:d.term)}</div></div>${options.map((x,i)=>`<button class="option" data-choice="${i}"><span class="choice-letter">${'ABCD'[i]}.</span><span class="choice-content">${optionMarkup(x)}</span></button>`).join('')}</div><div class="row muted"><span>正解 ${history.filter(x=>x.ok).length} ／ 不正解 ${history.filter(x=>x.ok===false).length} ／ スキップ ${history.filter(x=>x.skipped).length}</span><button class="tiny" data-action="restart">やり直す</button></div>${quizDock(false)}`}
-function feedback(){const d=queue[pos],ok=choice===d.id,skipped=choice==='__skip__',parts=exampleParts(d),letter='ABCD'[options.findIndex(x=>x.id===d.id)];const correct=`<div class="answer-choice"><span class="choice-letter">${letter}.</span><div class="choice-content">${mode==='context'?optionMarkup(d):pairMarkup(d)}</div></div>`;const field=(label,value,klass='')=>`<section class="feedback-field"><div class="eyebrow">${label}</div><div class="feedback-value ${klass}">${esc(value)}</div></section>`;return `<div class="panel feedback-panel" aria-label="解答"><div class="feedback-header"><strong role="status" class="${skipped?'skiptext':ok?'goodtext':'badtext'}">${skipped?'スキップ':ok?'○ 正解':'× 不正解'}</strong><span class="muted">${pos+1} / ${queue.length} 問</span><div class="question-meta">${bookmarkButton(d)}<button class="tiny" data-action="exitfeedback">終了</button></div></div><section class="feedback-field"><div class="eyebrow">正解</div>${correct}</section>${field('例文',parts[0],'kanji')}${field('例文の読み（書き下し文）',d.exampleReading)}${field('例文の意味',parts[1]||d.meaning)}</div>${quizDock(true)}`}
+function optionText(d){return mode==='writing'?d.exampleReading:mode==='reading'?d.reading:mode==='context'?(exampleParts(d)[1]||d.meaning):d.reading+' ／ '+d.meaning}
+function buildOptions(d){const valid=x=>x.id!==d.id&&x.term!==d.term&&optionText(x)!==optionText(d)&&(mode==='context'||mode==='writing'||(x.reading!==d.reading&&x.meaning!==d.meaning&&!pairsFor(x).some(([r,m])=>pairsFor(d).some(([dr,dm])=>r===dr||(mode!=='reading'&&m===dm)))));const pool=[...shuffle(data.filter(x=>x.type===d.type&&x.topic===d.topic&&valid(x))),...shuffle(data.filter(x=>x.type===d.type&&x.topic!==d.topic&&valid(x))),...shuffle(data.filter(x=>x.type!==d.type&&valid(x)))];const seen=new Set([optionText(d)]),a=[d];for(const x of pool){const t=optionText(x);if(!seen.has(t)){a.push(x);seen.add(t)}if(a.length===4)break}return shuffle(a)}
+function quiz(){let d=queue[pos];if(!options.length){options=buildOptions(d);quizStates.set(pos,{choice:null,options:[...options]})}return `<div class="panel">${questionHeader(d)}<div class="face" style="min-height:120px"><div class="eyebrow">${mode==='writing'?'正しい書き下し文':mode==='context'?'次の文の現代語訳':mode==='reading'?'正しい読み方':'正しい読み方と意味'}</div><div class="term">${esc((mode==='context'||mode==='writing')?exampleParts(d)[0]:d.term)}</div></div>${options.map((x,i)=>`<button class="option" data-choice="${i}"><span class="choice-letter">${'ABCD'[i]}.</span><span class="choice-content">${optionMarkup(x)}</span></button>`).join('')}</div><div class="row muted"><span>正解 ${history.filter(x=>x.ok).length} ／ 不正解 ${history.filter(x=>x.ok===false).length} ／ スキップ ${history.filter(x=>x.skipped).length}</span><button class="tiny" data-action="restart">やり直す</button></div>${quizDock(false)}`}
+function feedback(){const d=queue[pos],ok=choice===d.id,skipped=choice==='__skip__',parts=exampleParts(d),letter='ABCD'[options.findIndex(x=>x.id===d.id)];const correct=`<div class="answer-choice"><span class="choice-letter">${letter}.</span><div class="choice-content">${(mode==='context'||mode==='writing')?optionMarkup(d):pairMarkup(d)}</div></div>`;const field=(label,value,klass='')=>`<section class="feedback-field"><div class="eyebrow">${label}</div><div class="feedback-value ${klass}">${esc(value)}</div></section>`;return `<div class="panel feedback-panel" aria-label="解答"><div class="feedback-header"><strong role="status" class="${skipped?'skiptext':ok?'goodtext':'badtext'}">${skipped?'スキップ':ok?'○ 正解':'× 不正解'}</strong><span class="muted">${pos+1} / ${queue.length} 問</span><div class="question-meta">${bookmarkButton(d)}<button class="tiny" data-action="exitfeedback">終了</button></div></div><section class="feedback-field"><div class="eyebrow">正解</div>${correct}</section>${field('例文',parts[0],'kanji')}${field('例文の読み（書き下し文）',d.exampleReading)}${field('例文の意味',parts[1]||d.meaning)}</div>${quizDock(true)}`}
 function result(){const n=history.filter(x=>!x.skipped).length,c=history.filter(x=>x.ok===true).length,skips=history.filter(x=>x.skipped).length;return `<div class="panel"><div class="empty"><div class="eyebrow">${queue.length?'学習完了':'対象項目なし'}</div><div style="font-size:36px;font-weight:bold;color:var(--ink)">${n?Math.round(c/n*100)+'%':'—'}</div>${queue.length?`正解・暗記済 ${c} ／ 不正解 ${n-c}${tab==='quiz'?' ／ スキップ '+skips:''}`:'出題範囲を変更してください。'}</div>${history.filter(x=>x.ok===false||x.skipped).map(x=>{let d=data.find(d=>d.id===x.id);return `<div class="item"><b>${esc(d.term)}</b>${x.skipped?' <span class="muted">（スキップ）</span>':''}${pairMarkup(d)}</div>`}).join('')}<div class="actions">${tab==='quiz'&&queue.length?'<button class="btn secondary" data-action="previous">← 前の問題</button>':''}<button class="btn secondary" data-action="restart">もう一度</button><button class="btn" data-action="review">間違いを復習</button></div></div>`}
 function listItems(){let a=sorted(filtered()).filter(d=>[d.term,d.reading,d.meaning,d.topic].join(' ').includes(search));return `<div class="muted">${a.length}件 · タップして解説</div>${a.map(d=>`<div class="bookmark-list-row"><details class="item" data-item-id="${esc(d.id)}"><summary><span class="rank ${d.rank}">${d.rank}</span> <b>${esc(d.term)}</b> <span class="muted">${d.type} · ${d.topic} · ${mastered(d)?'習得済':missed(d)?'要復習':rec(d).last?'学習済':'未学習'}</span></summary>${detail(d)}</details>${bookmarkButton(d)}</div>`).join('')||'<p class="empty">該当なし</p>'}`}
 function list(){return `<input type="search" id="search" placeholder="漢字・読み・意味で検索" value="${esc(search)}"><div class="panel" id="items">${listItems()}</div>`}
 function group(a,l){let n=a.filter(mastered).length;return `<div class="row"><span>${l}</span><span class="muted">${n}/${a.length}</span></div>${bar(n,a.length)}`}
-function stats(){let r=Object.values(records),c=r.reduce((n,r)=>n+r.correct,0),w=r.reduce((n,r)=>n+r.wrong,0);return `<div class="panel"><h2>学習記録</h2><div class="stats">${stat(c+w,'累計回答')}${stat(c+w?Math.round(c/(c+w)*100)+'%':'—','正答・暗記率')}${stat(data.filter(due).length,'復習期限到来')}</div><div class="actions"><button class="btn" data-action="due">今日の復習</button><button class="btn secondary" data-action="review">間違いを復習</button></div><h3>ブックマーク（${bookmarks.size}件）</h3><div class="actions"><button class="btn secondary" data-action="bookmarkedlist">登録一覧</button><button class="btn secondary" data-action="bookmarkedcards">暗記</button><button class="btn" data-action="bookmarkedquiz">四択テスト</button></div><h3>頻出度別</h3>${['S','A','B'].map(r=>group(data.filter(d=>d.rank===r),r+'ランク')).join('')}<h3>分野別</h3>${['句形','副詞'].map(t=>group(data.filter(d=>d.type===t),t)).join('')}<p class="muted">2回連続正解で習得済み。復習間隔は1・3・7・14・30日。間違いは即復習対象。</p><h3>データ管理</h3><p class="muted">${saved?'この端末に学習記録を保存します。ブラウザのデータ消去等に備えてバックアップしてください。':'保存できない環境です。バックアップを使用してください。'}</p><div class="actions"><button class="btn secondary" data-action="export">バックアップ</button><button class="btn secondary" data-action="import">記録を復元</button></div><input id="importfile" type="file" accept="application/json,.json" hidden><div class="actions"><button class="btn secondary" data-action="checkupdate">更新を確認</button><button class="btn bad" data-action="reset">記録を初期化</button></div><p id="status" role="status" class="muted"></p><h3>学習優先度について</h3><p class="muted">S＝最優先、A＝頻出、B＝発展。入試全問題の実測頻度ではなく、公開教材の重点分野と読解上の重要性に基づく独自分類です。例文は学習用の作例です。</p><p class="muted">参考：<a href="https://www.obunsha.co.jp/product/detail/035108" target="_blank" rel="noopener">旺文社 ミニマム漢文</a>・<a href="https://www.eigo-duke.com/exam/kanbunindex.html" target="_blank" rel="noopener">英語漬け.com 漢文</a>。個々のランクは当アプリ独自の推定です。</p><h3>インストール</h3><p class="muted">HTTPSで公開したページをiPhoneのSafariで開き、共有 → ホーム画面に追加。初回はオンラインで開いてください。更新は同じURLで行います。</p></div>`}
+function stats(){let r=Object.values(records),c=r.reduce((n,r)=>n+r.correct,0),w=r.reduce((n,r)=>n+r.wrong,0);return `<div class="panel"><h2>学習記録</h2><div class="stats">${stat(c+w,'累計回答')}${stat(c+w?Math.round(c/(c+w)*100)+'%':'—','正答・暗記率')}${stat(data.filter(due).length,'復習期限到来')}</div><div class="actions"><button class="btn" data-action="due">今日の復習</button><button class="btn secondary" data-action="review">間違いを復習</button></div><h3>ブックマーク（${bookmarks.size}件）</h3><div class="actions"><button class="btn secondary" data-action="bookmarkedlist">登録一覧</button><button class="btn secondary" data-action="bookmarkedcards">暗記</button><button class="btn" data-action="bookmarkedquiz">四択テスト</button></div><h3>頻出度別</h3>${['S','A','B'].map(r=>group(data.filter(d=>d.rank===r),r+'ランク')).join('')}<h3>分野別</h3>${categories.map(t=>group(data.filter(d=>d.type===t),t)).join('')}<details><summary>小分類別の習得率</summary>${categories.map(t=>'<h3>'+esc(t)+'</h3>'+[...new Set(data.filter(d=>d.type===t).map(d=>d.topic))].map(p=>group(data.filter(d=>d.type===t&&d.topic===p),p)).join('')).join('')}</details><p class="muted">2回連続正解で習得済み。復習間隔は1・3・7・14・30日。間違いは即復習対象。</p><h3>データ管理</h3><p class="muted">${saved?'この端末に学習記録を保存します。ブラウザのデータ消去等に備えてバックアップしてください。':'保存できない環境です。バックアップを使用してください。'}</p><div class="actions"><button class="btn secondary" data-action="export">バックアップ</button><button class="btn secondary" data-action="import">記録を復元</button></div><input id="importfile" type="file" accept="application/json,.json" hidden><div class="actions"><button class="btn secondary" data-action="checkupdate">更新を確認</button><button class="btn bad" data-action="reset">記録を初期化</button></div><p id="status" role="status" class="muted"></p><h3>学習優先度について</h3><p class="muted">S＝最優先、A＝頻出、B＝発展。入試全問題の実測頻度ではなく、公開教材の重点分野と読解上の重要性に基づく独自分類です。例文は学習用の作例です。</p><p class="muted">分類の参考：<a href="https://www.obunsha.co.jp/product/detail/035413" target="_blank" rel="noopener">旺文社 漢文句法 演習ドリル</a>・<a href="https://tb.sanseido-publ.co.jp/gakusan/g-h-school/g-hs-kokugo/hs-ko-exam/gakusan-9418/" target="_blank" rel="noopener">三省堂 漢文キーワード講義</a>。例文・個別の順位は独自作成です。</p><p class="muted">参考：<a href="https://www.obunsha.co.jp/product/detail/035108" target="_blank" rel="noopener">旺文社 ミニマム漢文</a>・<a href="https://www.eigo-duke.com/exam/kanbunindex.html" target="_blank" rel="noopener">英語漬け.com 漢文</a>。個々のランクは当アプリ独自の推定です。</p><h3>インストール</h3><p class="muted">HTTPSで公開したページをiPhoneのSafariで開き、共有 → ホーム画面に追加。初回はオンラインで開いてください。更新は同じURLで行います。</p></div>`}
 function render(){overview();document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('on',b.dataset.tab===tab);b.setAttribute('aria-selected',String(b.dataset.tab===tab))});const practice=tab==='cards'||tab==='quiz',answerOpen=tab==='quiz'&&pos<queue.length&&choice!==null;document.body.classList.toggle('practice-mode',practice);document.body.classList.toggle('answer-open',answerOpen);document.body.classList.toggle('quiz-active',tab==='quiz'&&pos<queue.length);const exercise=practice?(answerOpen?feedback():pos>=queue.length?result():tab==='cards'?cards():quiz()):'';$('#main').innerHTML=tab==='stats'?stats():tab==='list'?list():`<div id="exercise">${exercise}</div>`;const settings=$('#practice-settings-bottom');settings.hidden=tab==='stats';settings.innerHTML=settings.hidden?'':`<div class="practice-settings"><h2>出題設定</h2>${filters()}</div>`;if(answerOpen){const rect=$('#exercise').getBoundingClientRect();if(rect.top<0)window.scrollBy(0,rect.top-8)}}
 const status=s=>{if($('#status'))$('#status').textContent=s};
 let registration=null,waiting=null,reloading=false;
@@ -260,9 +526,9 @@ if('serviceWorker' in navigator&&location.protocol!=='file:'){
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloading)location.reload()});document.addEventListener('visibilitychange',()=>{if(!document.hidden&&registration)registration.update().catch(()=>{})});
 }
 function connection(){$('#connection').textContent=navigator.onLine?'オンライン':'オフライン'}window.addEventListener('online',connection);window.addEventListener('offline',connection);connection();
-document.addEventListener('change',async e=>{let id=e.target.id,v=e.target.value;if(id==='importfile'){try{const f=e.target.files[0];if(!f)return;const p=JSON.parse(await f.text());if(p.app!=='kanbun-koryaku'||p.schema!==1||!p.records||typeof p.records!=='object'||Array.isArray(p.records))throw Error();let clean={};for(const [k,r] of Object.entries(p.records)){if(!r||!['correct','wrong','streak','next'].every(n=>Number.isFinite(r[n])&&r[n]>=0)||!['right','wrong',''].includes(r.last))throw Error();if(data.some(d=>d.id===k))clean[k]={correct:Math.floor(r.correct),wrong:Math.floor(r.wrong),streak:Math.floor(r.streak),next:r.next,last:r.last}}if(confirm('現在の学習記録をバックアップの内容に置き換えますか？')){records=clean;if(Array.isArray(p.bookmarks)){bookmarks=new Set(p.bookmarks.filter(id=>data.some(d=>d.id===id)));saveBookmarks()}save();render();status('復元しました。')}}catch{status('読み込めません。漢文攻略のバックアップJSONを指定してください。')}return}switch(id){case'type':type=v;break;case'rank':rank=v;break;case'scope':scope=v;break;case'order':order=v;break;case'mode':mode=v;break;case'limit':limit=v;break;default:return}start()});
+document.addEventListener('change',async e=>{let id=e.target.id,v=e.target.value;if(id==='importfile'){try{const f=e.target.files[0];if(!f)return;const p=JSON.parse(await f.text());if(p.app!=='kanbun-koryaku'||p.schema!==1||!p.records||typeof p.records!=='object'||Array.isArray(p.records))throw Error();let clean={};for(const [k,r] of Object.entries(p.records)){if(!r||!['correct','wrong','streak','next'].every(n=>Number.isFinite(r[n])&&r[n]>=0)||!['right','wrong',''].includes(r.last))throw Error();if(data.some(d=>d.id===k))clean[k]={correct:Math.floor(r.correct),wrong:Math.floor(r.wrong),streak:Math.floor(r.streak),next:r.next,last:r.last}}if(confirm('現在の学習記録をバックアップの内容に置き換えますか？')){records=clean;if(Array.isArray(p.bookmarks)){bookmarks=new Set(p.bookmarks.filter(id=>data.some(d=>d.id===id)));saveBookmarks()}save();render();status('復元しました。')}}catch{status('読み込めません。漢文攻略のバックアップJSONを指定してください。')}return}switch(id){case'type':type=v;topic='all';break;case'topic':topic=v;break;case'rank':rank=v;break;case'scope':scope=v;break;case'order':order=v;break;case'mode':mode=v;break;case'limit':limit=v;break;default:return}start()});
 document.addEventListener('input',e=>{if(e.target.id==='search'){search=e.target.value;$('#items').innerHTML=listItems()}});
-document.addEventListener('click',async e=>{let b=e.target.closest('[data-tab],[data-action],[data-choice]');if(!b)return;if(b.dataset.tab){tab=b.dataset.tab;start();return}if(b.dataset.choice!==undefined){if(choice!==null)return;const selected=options[+b.dataset.choice];if(selected)quizAnswer(selected.id);return}let a=b.dataset.action;if(a==='previous'){if(tab==='quiz'&&pos>0)gotoQuiz(pos-1);return}else if(a==='quizskip'){quizAnswer('__skip__');return}else if(a==='bookmark'){toggleBookmark(b.dataset.id);return}else if(['bookmarkedlist','bookmarkedcards','bookmarkedquiz'].includes(a)){tab=a==='bookmarkedlist'?'list':a==='bookmarkedcards'?'cards':'quiz';scope='bookmarked';type='all';rank='all';search='';start();window.scrollTo(0,0);return}else if(a==='reveal'){reveal=true;render()}else if(a==='right'||a==='wrong'){if(!reveal)return;mark(queue[pos],a==='right');next()}else if(a==='exitfeedback'){pos=queue.length;choice=null;options=[];render()}else if(a==='next'||a==='skip'){next();if(tab==='quiz')window.scrollTo(0,0)}else if(a==='restart'){start()}else if(a==='review'||a==='due'){tab='cards';scope=a==='review'?'missed':'due';type='all';rank='all';start()}else if(a==='export'){let blob=new Blob([JSON.stringify({app:'kanbun-koryaku',schema:1,exportedAt:new Date().toISOString(),records,bookmarks:[...bookmarks]},null,2)],{type:'application/json'});let url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='kanbun-backup-'+new Date().toISOString().slice(0,10)+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status('バックアップファイルを出力しました。')}else if(a==='import'){$('#importfile').click()}else if(a==='reset'){if(confirm('すべての学習記録を削除しますか？（ブックマークは残ります）')){records={};save();render();status('初期化しました。')}}else if(a==='checkupdate'){if(!registration){status('更新機能はHTTPS公開後に利用できます。');return}try{await registration.update();status('更新確認を実行しました。新しい版が見つかると画面上部に表示されます。')}catch{status('更新を確認できません。接続を確認してください。')}}else if(a==='applyupdate'&&waiting){reloading=true;waiting.postMessage({type:'SKIP_WAITING'})}});
+document.addEventListener('click',async e=>{let b=e.target.closest('[data-tab],[data-action],[data-choice]');if(!b)return;if(b.dataset.tab){tab=b.dataset.tab;start();return}if(b.dataset.choice!==undefined){if(choice!==null)return;const selected=options[+b.dataset.choice];if(selected)quizAnswer(selected.id);return}let a=b.dataset.action;if(a==='previous'){if(tab==='quiz'&&pos>0)gotoQuiz(pos-1);return}else if(a==='quizskip'){quizAnswer('__skip__');return}else if(a==='bookmark'){toggleBookmark(b.dataset.id);return}else if(['bookmarkedlist','bookmarkedcards','bookmarkedquiz'].includes(a)){tab=a==='bookmarkedlist'?'list':a==='bookmarkedcards'?'cards':'quiz';scope='bookmarked';type='all';topic='all';rank='all';search='';start();window.scrollTo(0,0);return}else if(a==='reveal'){reveal=true;render()}else if(a==='right'||a==='wrong'){if(!reveal)return;mark(queue[pos],a==='right');next()}else if(a==='exitfeedback'){pos=queue.length;choice=null;options=[];render()}else if(a==='next'||a==='skip'){next();if(tab==='quiz')window.scrollTo(0,0)}else if(a==='restart'){start()}else if(a==='review'||a==='due'){tab='cards';scope=a==='review'?'missed':'due';type='all';topic='all';rank='all';start()}else if(a==='export'){let blob=new Blob([JSON.stringify({app:'kanbun-koryaku',schema:1,exportedAt:new Date().toISOString(),records,bookmarks:[...bookmarks]},null,2)],{type:'application/json'});let url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='kanbun-backup-'+new Date().toISOString().slice(0,10)+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status('バックアップファイルを出力しました。')}else if(a==='import'){$('#importfile').click()}else if(a==='reset'){if(confirm('すべての学習記録を削除しますか？（ブックマークは残ります）')){records={};save();render();status('初期化しました。')}}else if(a==='checkupdate'){if(!registration){status('更新機能はHTTPS公開後に利用できます。');return}try{await registration.update();status('更新確認を実行しました。新しい版が見つかると画面上部に表示されます。')}catch{status('更新を確認できません。接続を確認してください。')}}else if(a==='applyupdate'&&waiting){reloading=true;waiting.postMessage({type:'SKIP_WAITING'})}});
 start();
 })();
 </script></body></html>
