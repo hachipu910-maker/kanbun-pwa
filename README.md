@@ -18,3 +18,4 @@ index.html単体も一般的なブラウザで試用可能。ただしfile://で
 
 ## ローカル開発
 `python -m http.server 8000` をこのフォルダで実行して http://localhost:8000/ を開く。localhostではService Workerが動作する。
+Kanbun PWA
