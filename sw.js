@@ -1,4 +1,4 @@
-const CACHE='kanbun-koryaku-v2.0.0';
+const CACHE='kanbun-koryaku-v2.1.0';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./icon-maskable.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const name of await caches.keys()){if(name.startsWith('kanbun-koryaku-')&&name!==CACHE)await caches.delete(name)}await self.clients.claim()})()));
